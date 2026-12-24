@@ -153,15 +153,16 @@ rules:
 - GEOSITE,category-game-platforms-download,🎯 全球直连
 - GEOSITE,category-public-tracker,🎯 全球直连
 - GEOSITE,category-communication,💬 即时通讯
-- GEOSITE,category-social-media-!cn,🌐 社交媒体
 - GEOSITE,openai,🤖 ChatGPT
 - GEOSITE,category-ai-!cn,🤖 AI服务
+- GEOSITE,category-social-media-!cn,🌐 社交媒体
 - GEOSITE,github,🚀 GitHub
 - GEOSITE,category-speedtest,🚀 测速工具
 - GEOSITE,steam,🎮 Steam
 - GEOSITE,youtube,📹 YouTube
 - GEOSITE,apple-tvplus,🎥 AppleTV+
 - GEOSITE,apple,🍎 苹果服务
+- GEOSITE,category-games,🎮 游戏平台
 - GEOSITE,microsoft,Ⓜ️ 微软服务
 - GEOSITE,googlefcm,📢 谷歌FCM
 - GEOSITE,google,🇬 谷歌服务
@@ -173,7 +174,6 @@ rules:
 - GEOSITE,category-emby,🎥 Emby
 - GEOSITE,spotify,🎻 Spotify
 - GEOSITE,bahamut,📺 Bahamut
-- GEOSITE,category-games,🎮 游戏平台
 - GEOSITE,category-entertainment,🌎 国外媒体
 - GEOSITE,category-ecommerce,🛒 国外电商
 - GEOSITE,gfw,🚀 手动选择
